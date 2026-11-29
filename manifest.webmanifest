@@ -1,0 +1,20 @@
+{
+ "name": "Lilou — IA e-commerce & marketing",
+ "short_name": "Lilou",
+ "description": "Ton IA personnelle e-commerce, développement, marketing digital et community management, qui fonctionne directement sur ton iPhone.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0d0f14",
+ "theme_color": "#0d0f14",
+ "lang": "fr",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
